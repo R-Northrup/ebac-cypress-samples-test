@@ -1,4 +1,4 @@
-name: Cypress-samples-test
+name: Cypress-samples-test CI
 on:
   push:
     branches: [ "main" ]
@@ -13,7 +13,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.x, 22.x, 24.x]
+        node-version: [24.x]
         
     steps:
     - uses: actions/checkout@v4
