@@ -1,3 +1,6 @@
+Criação de um workflow de Integração Contínua utilizando GitHub Actions tendo como base o repositório de exemplo do cypress disponibilizado pela EBAC. 
+
+
 # Projeto Base - Cypress
 
 Este é um projeto base para testes automatizados utilizando o **Cypress**.
